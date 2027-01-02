@@ -160,4 +160,4 @@ Completed secondary education. Built early foundations in science and technology
 
 ---
 
-<sub>🤖 Auto-generated from [Notion CMS](https://notion.so) · Last updated: 1 January 2027</sub>
+<sub>🤖 Auto-generated from [Notion CMS](https://notion.so) · Last updated: 2 January 2027</sub>
